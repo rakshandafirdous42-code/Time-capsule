@@ -1,0 +1,282 @@
+/* Warm Vintage Color Palette */
+:root {
+  --bg-dark-green: #1e3528;
+  --card-paper: #fbf6ec;
+  --ink-dark: #2c1e16;
+  --ink-muted: #6b5344;
+  --gold-accent: #b08946;
+  --gold-hover: #947134;
+  --wax-gold: #b08946;
+  --border-vintage: #dccab0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-dark-green);
+  /* Subtle vintage paper texture using radial gradients */
+  background-image: radial-gradient(rgba(176, 137, 70, 0.12) 1px, transparent 0);
+  background-size: 24px 24px;
+  color: var(--ink-dark);
+  font-family: 'Georgia', 'Times New Roman', serif;
+  line-height: 1.6;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* Header Styling */
+header {
+  text-align: center;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--border-vintage);
+  padding-bottom: 24px;
+}
+
+.subtitle {
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  color: var(--gold-accent);
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+h1 {
+  font-size: 2.6rem;
+  font-weight: normal;
+  color: #fbf6ec;
+  margin-bottom: 10px;
+  font-size: 2.6rem;
+  font-weight: normal;
+  color: #fbf6ec;
+  margin-bottom: 10px;
+  text-shadow: 0 0 12px rgba(212, 175, 55, 0.85), 0 0 28px rgba(176, 137, 70, 0.6);
+}
+
+.description {
+  color: #dccab0;
+  font-style: italic;
+  font-size: 1rem;
+}
+
+/* Form Card (Stationery Sheet Look) */
+.capsule-form-card {
+  background-color: var(--card-paper);
+  border: 1px solid var(--border-vintage);
+  border-radius: 6px;
+  padding: 32px;
+  box-shadow: 0 8px 24px rgba(44, 30, 22, 0.08);
+  margin-bottom: 48px;
+}
+
+h2 {
+  font-size: 1.4rem;
+  font-weight: normal;
+  border-bottom: 1px dashed var(--border-vintage);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  color: var(--ink-dark);
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="datetime-local"],
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  background-color: #fffdf9;
+  border: 1px solid var(--border-vintage);
+  border-radius: 4px;
+  font-family: 'Georgia', serif;
+  font-size: 1rem;
+  color: var(--ink-dark);
+  transition: border-color 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--gold-accent);
+}
+
+/* Wax-Seal Inspired Button */
+.seal-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: var(--wax-gold);
+  color: #fbf6ec;
+  border: none;
+  border-radius: 4px;
+  font-family: 'Georgia', serif;
+  font-size: 1.05rem;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.seal-btn:hover {
+  background-color: #947134;
+}
+
+.seal-btn:active {
+  transform: scale(0.99);
+}
+
+/* Sealed Vault Grid */
+.capsule-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.capsule-card {
+  background-color: var(--card-paper);
+  border: 1px solid var(--border-vintage);
+  border-left: 5px solid var(--gold-accent);
+  border-radius: 6px;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(44, 30, 22, 0.06);
+  position: relative;
+}
+
+.capsule-card.locked {
+  border-left-color: var(--wax-gold);
+}
+
+.capsule-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.capsule-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.status-badge {
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.status-locked {
+  background-color: rgba(139, 38, 38, 0.12);
+  color: var(--wax-gold);
+  font-weight: bold;
+}
+
+.status-unlocked {
+  background-color: rgba(176, 137, 70, 0.18);
+  color: var(--gold-hover);
+  font-weight: bold;
+}
+
+.countdown-box {
+  background-color: var(--bg-dark-green);
+  padding: 12px;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #fbf6ec;
+  margin-top: 10px;
+}
+
+.letter-content {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--border-vintage);
+  white-space: pre-wrap;
+  color: var(--ink-dark);
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: var(--ink-muted);
+  font-size: 0.8rem;
+  cursor: pointer;
+  margin-top: 12px;
+  text-decoration: underline;
+}
+
+.delete-btn:hover {
+  color: var(--wax-gold);
+}
+
+/* Festive Falling Snowflakes & Sparkles */
+.snowflake {
+  position: fixed;
+  top: -10%;
+  font-size: 1.4rem;
+  opacity: 0.75;
+  pointer-events: none;
+  z-index: 999;
+  animation: fall 10s linear infinite;
+}
+
+.snowflake:nth-child(1) { left: 10%; animation-duration: 9s; }
+.snowflake:nth-child(2) { left: 30%; animation-duration: 12s; animation-delay: 2s; }
+.snowflake:nth-child(3) { left: 55%; animation-duration: 10s; animation-delay: 4s; }
+.snowflake:nth-child(4) { left: 75%; animation-duration: 13s; animation-delay: 1s; }
+.snowflake:nth-child(5) { left: 90%; animation-duration: 11s; animation-delay: 3s; }
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
+
+.signature-footer {
+  text-align: center;
+  margin-top: 40px;
+  color: var(--gold-accent);
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+/* Click-to-Spawn Festive Sparkle Burst */
+.click-sparkle {
+  position: fixed;
+  font-size: 1.5rem;
+  pointer-events: none;
+  z-index: 1000;
+  transform: translate(-50%, -50%);
+  animation: popAndFloat 0.9s ease-out forwards;
+}
+
+@keyframes popAndFloat {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.5);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -90%) scale(1.3) rotate(15deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -140%) scale(0.8) rotate(-15deg);
+  }
+}

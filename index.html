@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Vintage Time Capsule</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="snowflakes" aria-hidden="true">
+    <div class="snowflake">❄️</div>
+    <div class="snowflake">✨</div>
+    <div class="snowflake">❄️</div>
+    <div class="snowflake">🎄</div>
+    <div class="snowflake">✨</div>
+  </div>
+  <div class="container">
+    <!-- Header Section -->
+    <header>
+      <p class="subtitle">PRESERVE A MEMORY IN TIME</p>
+      <h1>The Time Capsule</h1>
+      <p class="description">Write a letter to your future self, seal it away, and unlock it when the day arrives.</p>
+    </header>
+
+    <!-- Write & Seal Form -->
+    <section class="capsule-form-card">
+      <h2>Compose a New Capsule</h2>
+      
+      <form id="capsuleForm">
+        <div class="input-group">
+          <label for="title">Capsule Title</label>
+          <input type="text" id="title" placeholder="e.g., To Me on Graduation Day..." required>
+        </div>
+
+        <div class="input-group">
+          <label for="message">Your Letter</label>
+          <textarea id="message" rows="5" placeholder="Dear Future Me..." required></textarea>
+        </div>
+
+        <div class="input-group">
+          <label for="unlockDate">Unlock Date & Time</label>
+          <input type="datetime-local" id="unlockDate" required>
+        </div>
+
+        <button type="submit" class="seal-btn">Seal Capsule</button>
+      </form>
+    </section>
+
+    <!-- Display Saved Capsules -->
+    <section class="vault-section">
+      <h2>Your Sealed Vault</h2>
+      <div id="capsuleList" class="capsule-grid">
+        <!-- Sealed capsules will appear here automatically -->
+      </div>
+    </section>
+  </div>
+<footer class="signature-footer">
+  <p>Crafted with ✨ by [Rakshanda firdous] • 2026</p>
+</footer>
+  <script src="script.js"></script>
+</body>
+</html>
